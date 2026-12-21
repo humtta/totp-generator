@@ -2,5 +2,9 @@
   "name": "totp-generator",
   "description": "A website for generating TOTP tokens",
   "version": "0.0.0",
-  "license": "MIT"
+  "license": "MIT",
+
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
 }
