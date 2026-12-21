@@ -3,5 +3,9 @@
 
   "packages": {
     "nodejs": "26.15.0"
+  },
+
+  "shell": {
+    "init_hook": ["npm install"]
   }
 }
