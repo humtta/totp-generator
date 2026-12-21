@@ -9,7 +9,8 @@
     "lint": "biome check .",
     "check": "npm run format && npm run lint",
 
-    "dev": "parcel"
+    "dev": "parcel",
+    "build": "parcel build"
   },
 
   "devDependencies": {
