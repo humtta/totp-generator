@@ -1,0 +1,6 @@
+{
+  "name": "totp-generator",
+  "description": "A website for generating TOTP tokens",
+  "version": "0.0.0",
+  "license": "MIT"
+}
